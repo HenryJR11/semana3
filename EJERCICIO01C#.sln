@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EJERCICIO01C#", "EJERCICIO0
 EndProject
 Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythonApplication1", "PythonApplication1\PythonApplication1.pyproj", "{5CAEC331-043D-46BA-B72F-E3F750A40643}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "semana2", "semana2\semana2.csproj", "{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -19,6 +21,10 @@ Global
 		{65DF53D7-F1BF-47EA-9479-60E1078E8750}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5CAEC331-043D-46BA-B72F-E3F750A40643}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{5CAEC331-043D-46BA-B72F-E3F750A40643}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
