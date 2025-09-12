@@ -1,0 +1,8 @@
+C:\Proyecto\semana3\semana2\bin\Debug\semana2.exe.config
+C:\Proyecto\semana3\semana2\bin\Debug\semana2.exe
+C:\Proyecto\semana3\semana2\bin\Debug\semana2.pdb
+C:\Proyecto\semana3\semana2\obj\Debug\semana2.csproj.AssemblyReference.cache
+C:\Proyecto\semana3\semana2\obj\Debug\semana2.csproj.CoreCompileInputs.cache
+C:\Proyecto\semana3\semana2\obj\Debug\semana2.exe
+C:\Proyecto\semana3\semana2\obj\Debug\semana2.pdb
+C:\Proyecto\semana3\semana2\obj\Debug\semana2.exe.config

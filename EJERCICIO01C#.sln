@@ -1,13 +1,17 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EJERCICIO01C#", "EJERCICIO01C#\EJERCICIO01C#.csproj", "{65DF53D7-F1BF-47EA-9479-60E1078E8750}"
 EndProject
 Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythonApplication1", "PythonApplication1\PythonApplication1.pyproj", "{5CAEC331-043D-46BA-B72F-E3F750A40643}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "semana2", "semana2\semana2.csproj", "{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{965ADE4B-7867-44E9-83DB-DAFC01BC7B75}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Semana4_c#", "..\Semana4_c#\Semana4_c#.csproj", "{397FE156-C473-47F6-8E57-2A58B5CA9263}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -25,6 +29,14 @@ Global
 		{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7FE4D095-CD22-41DC-9FB7-348C4EDAAE98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{965ADE4B-7867-44E9-83DB-DAFC01BC7B75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{965ADE4B-7867-44E9-83DB-DAFC01BC7B75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{965ADE4B-7867-44E9-83DB-DAFC01BC7B75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{965ADE4B-7867-44E9-83DB-DAFC01BC7B75}.Release|Any CPU.Build.0 = Release|Any CPU
+		{397FE156-C473-47F6-8E57-2A58B5CA9263}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{397FE156-C473-47F6-8E57-2A58B5CA9263}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{397FE156-C473-47F6-8E57-2A58B5CA9263}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{397FE156-C473-47F6-8E57-2A58B5CA9263}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -23,6 +23,7 @@ namespace EJERCICIO01C_
             Console.WriteLine($"\n{nombre}, bienvenido al curso FA de {carrera}");
 
 
+
         }
     }
 }
